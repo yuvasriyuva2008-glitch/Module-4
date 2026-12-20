@@ -30,9 +30,21 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+```
+d = {'b': 2, 'c': 1, 'a': 3}
+
+key_sort = dict(sorted(d.items()))
+value_sort = dict(sorted(d.items(), key=lambda x: x[1]))
+
+print("Sorted by keys:", key_sort)
+print("Sorted by values:", value_sort)
+```
 
 ## Sample Output
-
+```
+Sorted by keys: {'a': 3, 'b': 2, 'c': 1}
+Sorted by values: {'c': 1, 'b': 2, 'a': 3}
+```
 ## Result
+Thus, the Python program to sort a dictionary alphabetically by keys and values was executed successfully.
 
